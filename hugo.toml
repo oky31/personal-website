@@ -1,7 +1,8 @@
 title = "Awesome Hugo blog"
 baseURL = "http://localhost:1313/"
-languageCode = "en-us"
+languageCode = "en-gb"
 defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
 enableEmoji = true
 ignoreErrors = ["additional-script-loading-error"]
 
@@ -28,17 +29,93 @@ author = "Your Name"
     ordered = false
 
 [params]
-  sitename = "Awesome Hugo blog"
   defaultColor = "dark"
-  description = "Portfolio and blog for a software engineer"
-  mainSections = ["posts"]
   toc = true
   tocOpen = false
   goToTop = true
   rssFeedDescription = "summary"
 
 [params.author]
-  intro = "Software engineer"
-  name = "Oky Saputra"
   email = ""
-  description = "Portfolio and blog"
+
+[languages.en]
+  languageCode = "en-gb"
+  languageName = "English"
+  contentDir = "content/en"
+  weight = 1
+
+  [languages.en.params]
+    sitename = "Awesome Hugo blog"
+    description = "Portfolio and blog for a software engineer"
+    mainSections = ["posts"]
+
+  [languages.en.params.author]
+    intro = "Software engineer"
+    name = "Oky Saputra"
+    description = "Portfolio and blog"
+
+  [languages.en.menu]
+    [[languages.en.menu.main]]
+      pageRef = "/"
+      name = "Home"
+      url = "/"
+      weight = 10
+
+    [[languages.en.menu.main]]
+      pageRef = "about"
+      name = "About"
+      url = "/about/"
+      weight = 20
+
+    [[languages.en.menu.main]]
+      pageRef = "projects"
+      name = "Projects"
+      url = "/projects/"
+      weight = 30
+
+    [[languages.en.menu.main]]
+      pageRef = "posts"
+      name = "Blog"
+      url = "/posts/"
+      weight = 40
+
+[languages.id]
+  languageCode = "id-id"
+  languageName = "Bahasa Indonesia"
+  contentDir = "content/id"
+  weight = 2
+
+  [languages.id.params]
+    sitename = "Blog Hugo Keren"
+    description = "Portofolio dan blog untuk software engineer"
+    mainSections = ["posts"]
+
+  [languages.id.params.author]
+    intro = "Software engineer"
+    name = "Oky Saputra"
+    description = "Portofolio dan blog"
+
+  [languages.id.menu]
+    [[languages.id.menu.main]]
+      pageRef = "/"
+      name = "Beranda"
+      url = "/"
+      weight = 10
+
+    [[languages.id.menu.main]]
+      pageRef = "about"
+      name = "Tentang"
+      url = "/about/"
+      weight = 20
+
+    [[languages.id.menu.main]]
+      pageRef = "projects"
+      name = "Proyek"
+      url = "/projects/"
+      weight = 30
+
+    [[languages.id.menu.main]]
+      pageRef = "posts"
+      name = "Blog"
+      url = "/posts/"
+      weight = 40
