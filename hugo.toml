@@ -1,5 +1,5 @@
 title = "Oky Saputra - Software Engineer"
-baseURL = "http://localhost:1313/"
+baseURL = "http://localhost:1313"
 languageCode = "en-gb"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
@@ -51,13 +51,13 @@ author = "Oky Saputra"
 
   [languages.en.params]
     sitename = "Oky Saputra's Blog"
-    description = "Portfolio and blog for a software engineer"
-    mainSections = ["posts"]
+    description = "The portfolio and blog of a backend software engineer specializing in scalable, business-critical systems."
+    mainSections = ["writing"]
 
   [languages.en.params.author]
-    intro = "Software engineer"
+    intro = "Designing systems where failure is not an option"
     name = "Oky Saputra"
-    description = "Portfolio and blog"
+    description = "I build reliable systems that power critical business operations — from payments to inventory at scale."
 
   [languages.en.menu]
     [[languages.en.menu.main]]
@@ -73,17 +73,18 @@ author = "Oky Saputra"
       weight = 20
 
     [[languages.en.menu.main]]
-      pageRef = "projects"
-      name = "Projects"
-      url = "/projects/"
+      pageRef = "writing"
+      name = "Writing"
+      url = "/writing/"
       weight = 30
 
     [[languages.en.menu.main]]
-      pageRef = "posts"
-      name = "Blog"
-      url = "/posts/"
+      pageRef = "projects"
+      name = "Projects"
+      url = "/projects/"
       weight = 40
 
+    
 
 ############################## indonesia language ################################
 [languages.id]
@@ -93,14 +94,14 @@ author = "Oky Saputra"
   weight = 2
 
   [languages.id.params]
-    sitename = "Blog Hugo Keren"
-    description = "Portofolio dan blog untuk software engineer"
-    mainSections = ["posts"]
+    sitename = "Blog Oky Saputra"
+    description = "Portofolio dan blog seorang software engineer backend yang berspesialisasi dalam sistem business-critical yang skalabel."
+    mainSections = ["writing"]
 
   [languages.id.params.author]
-    intro = "Software engineer"
+    intro = "Merancang sistem di mana kegagalan bukan pilihan"
     name = "Oky Saputra"
-    description = "Portofolio dan blog"
+    description = "Saya membangun sistem andal untuk mendukung operasi bisnis penting — dari pembayaran hingga pengelolaan stok dalam skala besar."
 
   [languages.id.menu]
     [[languages.id.menu.main]]
@@ -116,13 +117,13 @@ author = "Oky Saputra"
       weight = 20
 
     [[languages.id.menu.main]]
-      pageRef = "projects"
-      name = "Proyek"
-      url = "/projects/"
+      pageRef = "writing"
+      name = "Tulisan"
+      url = "/writing/"
       weight = 30
 
     [[languages.id.menu.main]]
-      pageRef = "posts"
-      name = "Blog"
-      url = "/posts/"
+      pageRef = "projects"
+      name = "Proyek"
+      url = "/projects/"
       weight = 40

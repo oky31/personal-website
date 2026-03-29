@@ -1,7 +1,8 @@
 ---
 title: About Me
-description: 'Hugo, the world''s fastest framework for building websites'
+description: 'Software Engineer with experience building business-critical systems like POS, CRM, ERP, inventory, and payment workflows'
 author: Oky Saputra
+toc: false
 ---
 
 I’m a Software Engineer with 9+ years of experience building and scaling business-critical systems, including POS, CRM, ERP, inventory, and payment workflows.
