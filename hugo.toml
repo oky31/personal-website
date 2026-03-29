@@ -1,4 +1,4 @@
-title = "Awesome Hugo blog"
+title = "Oky Saputra - Software Engineer"
 baseURL = "http://localhost:1313/"
 languageCode = "en-gb"
 defaultContentLanguage = "en"
@@ -6,7 +6,7 @@ defaultContentLanguageInSubdir = false
 enableEmoji = true
 ignoreErrors = ["additional-script-loading-error"]
 
-author = "Your Name"
+author = "Oky Saputra"
 
 [module]
   [[module.imports]]
@@ -38,6 +38,11 @@ author = "Your Name"
 [params.author]
   email = ""
 
+[params.socialLinks]
+  # LinkedIn and GitHub will be added later.
+
+
+############################## english language ################################
 [languages.en]
   languageCode = "en-gb"
   languageName = "English"
@@ -45,7 +50,7 @@ author = "Your Name"
   weight = 1
 
   [languages.en.params]
-    sitename = "Awesome Hugo blog"
+    sitename = "Oky Saputra's Blog"
     description = "Portfolio and blog for a software engineer"
     mainSections = ["posts"]
 
@@ -79,6 +84,8 @@ author = "Your Name"
       url = "/posts/"
       weight = 40
 
+
+############################## indonesia language ################################
 [languages.id]
   languageCode = "id-id"
   languageName = "Bahasa Indonesia"

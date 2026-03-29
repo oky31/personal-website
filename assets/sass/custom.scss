@@ -1,0 +1,62 @@
+.about-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  padding: 5rem 1.5rem 4rem;
+}
+
+.about-hero {
+  max-width: 44rem;
+}
+
+.about-name {
+  font-size: clamp(3rem, 8vw, 5.6rem);
+  line-height: 0.95;
+  font-weight: 800;
+  margin: 0 0 1rem;
+  letter-spacing: -0.04em;
+}
+
+.about-role {
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  color: #18d5c2;
+  margin: 0 0 1.75rem;
+  font-weight: 500;
+}
+
+.about-bio {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: rgba(233, 241, 245, 0.68);
+}
+
+.about-contact,
+.about-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.25rem;
+  margin-top: 2.25rem;
+}
+
+.about-contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: rgba(233, 241, 245, 0.68);
+}
+
+.about-contact-item a,
+.about-social a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.about-social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.about-icon {
+  opacity: 0.75;
+}
